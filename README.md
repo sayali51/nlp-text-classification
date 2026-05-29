@@ -46,7 +46,7 @@ week2/
 ## Setup & Run
 ```bash
 pip install -r requirements.txt
-jupyter notebook Week2_Text_Classification.ipynb
+jupyter notebook Text_Classification.ipynb
 ```
 
 ## Skills Demonstrated
